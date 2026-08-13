@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi 👋, I'm Snehal
+  Hi 👋, I'm Snehal Mahadev Tejam
 </h1>
 
 <h3 align="center">A Passionate Developer 🚀</h3>
