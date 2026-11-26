@@ -15,7 +15,7 @@
 - 💻 Working with Python, SQL, Excel and Power BI.
 - 🤖 Exploring Machine Learning and Artificial Intelligence.
 - 📈 Interested in Data Visualization and Real-World Projects.
-- 🌱 Continuously learning new technologies and improving my skills.
+- 🌱 Continuously learning new technologies.
 - 🤝 Open to learning and collaborating on projects.
 
 ---
@@ -51,11 +51,24 @@
 
 ## 🚀 Featured Projects
 
-- 📊 **Data Analysis Projects** – Exploring datasets and finding useful insights.
-- 🤖 **Machine Learning Projects** – Building predictive models using Python.
-- 🎓 **EduFinance AI** – Intelligent financial management framework for educational institutions.
+### 📊 Sales Data Analysis using Python
+- Analyzed sales data using Pandas and NumPy.
+- Performed product-wise, category-wise and region-wise analysis.
+- Created visualizations using Matplotlib.
 
-*More projects coming soon!*
+🔗 [View Project](https://github.com/Snehaltejam/Sales-Data-Analysis)
+
+### 🏥 Healthcare Anomaly Detection
+- Python-based machine learning project.
+- Exploring anomaly detection techniques.
+
+🔗 [View Project](https://github.com/Snehaltejam/Healthcare-Anomaly-Detection)
+
+### 🎓 EduFinance AI
+- Intelligent financial management framework for educational institutions.
+- Exploring Machine Learning and Agentic AI applications.
+
+*Project in progress.*
 
 ---
 
